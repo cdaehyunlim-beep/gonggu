@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T02:08:23Z",
+ "updated": "2026-11-29T03:07:47Z",
  "rows": [
   {
    "id": "casa_rim-luftrum",
@@ -657,7 +657,7 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "period": "11/23(월) ~ 11/29(일)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "",
    "source": "https://my.wiredy.io/saedek_oins"
   },
@@ -722,21 +722,6 @@
    "source": "https://www.instagram.com/p/Df0kXFXn-ih/"
   },
   {
-   "id": "kimzumma-plaison",
-   "influencer": "@kim.zumma",
-   "brand": "플레종",
-   "product": "수납함",
-   "category": "생활용품",
-   "scope": "담당",
-   "price": "",
-   "start": "2026-11-10",
-   "end": "2026-11-13",
-   "period": "11/10 11:08 ~ 11/13 11:08",
-   "status": "종료",
-   "note": "가격: 상품 링크가 네이버 쇼핑이라 미확인 / 11/14 게시물 \"토요일 마감\"",
-   "source": "https://link.inpock.co.kr/kim.zumma"
-  },
-  {
    "id": "kimzumma-batdya",
    "influencer": "@kim.zumma",
    "brand": "밧드야",
@@ -760,11 +745,11 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-27",
-   "end": "2026-11-29",
-   "period": "11/27 10시 ~ 11/29 20:44",
-   "status": "오늘 오픈",
-   "note": "11/25 게시물 \"27일 오전 10시 open\" (블프 한정수량) / 11/27 오픈 게시물 \"잠시 후 10시 오픈\", 링크 페이지 일정 11.27~11.29 20:44",
-   "source": "https://link.inpock.co.kr/kim.zumma"
+   "end": "2026-11-30",
+   "period": "11/27 10시 ~ 11/30",
+   "status": "진행 중",
+   "note": "11/25 게시물 \"27일 오전 10시 open\" (블프 한정수량) / 11/27 오픈 게시물 \"잠시 후 10시 오픈\", 링크 페이지 일정 11.27~11.29 20:44 / 11/27·11/28 게시물 \"11월 27일~30일까지\", \"#30일마감\"",
+   "source": "https://www.instagram.com/p/DgTiX77Ew2p/"
   },
   {
    "id": "kimzumma-ecila-mat",
@@ -895,10 +880,10 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-23",
-   "end": "2026-11-27",
-   "period": "11/23 10시 ~ 11/28 0시",
+   "end": "2026-11-29",
+   "period": "11/23 ~ 11/29(일) (연장)",
    "status": "오늘 마감",
-   "note": "",
+   "note": "11/29 링크 페이지 \"오늘(일) 마감\" 표기로 연장",
    "source": "https://www.instagram.com/p/DgEHOFzkgzE/"
   },
   {
@@ -910,10 +895,10 @@
    "scope": "담당",
    "price": "339,000원 (베노 단품 판매 페이지 표시가, 정가 429,000원 / 베노+노바 세트 738,000원, 설치비 7만원 별도)",
    "start": "2026-11-26",
-   "end": "2026-11-28",
-   "period": "11/26 10시 ~ 11/29 0시",
-   "status": "진행 중",
-   "note": "가격: 링크 페이지 단품·세트 스룩페이 판매 페이지 기준",
+   "end": "2026-11-29",
+   "period": "11/26 ~ 11/29(일) (연장)",
+   "status": "오늘 마감",
+   "note": "가격: 링크 페이지 단품·세트 스룩페이 판매 페이지 기준 / 11/29 링크 페이지 \"오늘(일) 마감\" 표기로 하루 연장",
    "source": "https://www.instagram.com/p/DgKiSs6kspI/"
   },
   {
@@ -957,24 +942,9 @@
    "start": "2026-11-24",
    "end": "2026-11-29",
    "period": "11/24 11시 ~ 11/30 0시",
-   "status": "진행 중",
-   "note": "11월 라인업 게시물에서 브랜드 확인 / 11/23 오픈 게시물 \"11월 24일(화) 오전 11시 OPEN\" / 가격: 아빠살림 공구몰 공구중 목록",
+   "status": "오늘 마감",
+   "note": "11월 라인업 게시물에서 브랜드 확인 / 11/23 오픈 게시물 \"11월 24일(화) 오전 11시 OPEN\" / 가격: 아빠살림 공구몰 공구중 목록 / 11/29 바이오 \"곧 마감\"",
    "source": "https://www.instagram.com/p/DgG0sBQksir/"
-  },
-  {
-   "id": "uni-myshoes",
-   "influencer": "@unidongdong",
-   "brand": "마이슈즈",
-   "product": "겨울 신발 (CJ, 최초 공구)",
-   "category": "의류·신발·잡화",
-   "scope": "제외",
-   "price": "",
-   "start": "2026-11-11",
-   "end": "2026-11-13",
-   "period": "11/11 12시 ~ 11/13 23:59",
-   "status": "종료",
-   "note": "",
-   "source": "https://link.inpock.co.kr/unidongdong"
   },
   {
    "id": "uni-signiel",
@@ -1002,7 +972,7 @@
    "start": "2026-11-22",
    "end": "2026-11-27",
    "period": "11/22 9시 ~ 11/27 23:59",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "11/10 링크 일정표에서 11/18~11/22 → 11/24~11/27로 변경 / 11/16 링크 페이지 일정 기준 11/24~27 → 11/25~29 / 11/17 링크 페이지 일정이 11/25~11/29 → 11/24~11/27로 변경 / 11/23 링크 페이지 OPEN, 시작 11/22로 당겨짐 (당초 11/24)",
    "source": "https://link.inpock.co.kr/unidongdong"
   },
@@ -1145,16 +1115,16 @@
    "id": "appa-pinkstuff",
    "influencer": "@appasallim",
    "brand": "핑크스터프",
-   "product": "전동솔",
+   "product": "전동 청소솔 + 페이스트",
    "category": "생활용품",
    "scope": "담당",
-   "price": "",
+   "price": "32,700원~ (전동키트 단품 기준, 세트A 전동키트+페이스트 1팩 43,600원 / 페이스트 3팩 32,700원)",
    "start": "2026-11-28",
    "end": "2026-12-01",
-   "period": "11/28 0시 ~ 12/2 0시",
-   "status": "오픈 예정",
-   "note": "11월 라인업 게시물 기준, 링크 일정표엔 아직 없음 / 링크 페이지 일정표에서 마감 확인",
-   "source": "https://www.instagram.com/p/DfI0io5koTZ/"
+   "period": "11/28(토) 11시 ~ 12/1(화)",
+   "status": "진행 중",
+   "note": "11월 라인업 게시물 기준, 링크 일정표엔 아직 없음 / 링크 페이지 일정표에서 마감 확인 / 11/27 #공구오픈 게시물 공구 기간·공구가",
+   "source": "https://www.instagram.com/p/DgRHTjREuaN/"
   },
   {
    "id": "casa_rim-tempo",
@@ -1352,21 +1322,6 @@
    "source": "https://www.instagram.com/p/Dfy5-FTEiFi/"
   },
   {
-   "id": "married-carepod",
-   "influencer": "@married_rim",
-   "brand": "케어팟",
-   "product": "최신상 가습기 X55V (2차)",
-   "category": "생활가전",
-   "scope": "담당",
-   "price": "229,000원 (정가 369,000원)",
-   "start": "2026-11-11",
-   "end": "2026-11-13",
-   "period": "11/11(수) 10시 ~ 3일간 (11/13 예정)",
-   "status": "종료",
-   "note": "바이오 일정 기준 / 11/8 게시물·바이오에서 오픈일 11/11로 변경, \"단 3일간\" (마감일은 3일 기준 추정) / 11/11 \"잠시후 10시\" 오픈 게시물, 선착순 100명 네이버페이 1만원 / 가격: 케어팟 공식몰 상품 페이지(큐브 X55V) 기준",
-   "source": "https://www.instagram.com/p/DflJLhECZDb/"
-  },
-  {
    "id": "married-urizero",
    "influencer": "@married_rim",
    "brand": "유리제로",
@@ -1562,21 +1517,6 @@
    "source": "https://www.instagram.com/p/DfqblAWkmah/"
   },
   {
-   "id": "ddohuni-hotpack",
-   "influencer": "@ddohuni_mom",
-   "brand": "아오라",
-   "product": "국내생산 어린이핫팩 (미니핫팩 40개)",
-   "category": "유아·아동",
-   "scope": "제외",
-   "price": "9,500원 (40개, 캡션 기준)",
-   "start": "2026-11-09",
-   "end": "2026-11-13",
-   "period": "11/9 ~ 11/13",
-   "status": "종료",
-   "note": "공구예고 게시물 / 링크 페이지 \"[아오라] 국내생산! 어린이핫팩\"에서 브랜드 확인 / 11/13 링크 페이지에 다시 \"오늘마감\" 표기 → 마감 11/13으로 조정",
-   "source": "https://www.instagram.com/p/DfgOOnYEr9p/"
-  },
-  {
    "id": "udin-decktile",
    "influencer": "@about_udin",
    "brand": "올웨이즈홈",
@@ -1588,7 +1528,7 @@
    "end": "2026-12-06",
    "period": "12/1 11시 ~ 12/6 23:59",
    "status": "오픈 예정",
-   "note": "링크 페이지 오픈예정 일정표 (\"색감맛집 세탁실 데크타일\")",
+   "note": "링크 페이지 오픈예정 일정표 (\"색감맛집 세탁실 데크타일\") / 11/28 예고 게시물은 \"12/1 11시 ~ 12/5 밤 11:59\"로 링크 페이지(12/6 23:59)와 다름",
    "source": "https://www.instagram.com/p/Df4lzdfB02R/"
   },
   {
@@ -1630,10 +1570,10 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-20",
-   "end": "2026-11-27",
-   "period": "11/20 11시 ~ 11/27 23:59",
+   "end": "2026-11-29",
+   "period": "11/20 ~ 11/29 (주말까지 연장)",
    "status": "오늘 마감",
-   "note": "이전 10차는 3초커피 시리즈",
+   "note": "이전 10차는 3초커피 시리즈 / 11/29 링크 페이지 \"(주말까지 연장) 새턴버드 10차\" 표기",
    "source": "https://link.inpock.co.kr/deelisa"
   },
   {
@@ -1752,7 +1692,7 @@
    "start": "2026-11-24",
    "end": "2026-11-27",
    "period": "11/24 11시 ~ 11/27 23:59",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "링크 페이지 오픈예정 일정표 / 11/23 게시물 캡션에서 브랜드 확인 / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
    "source": "https://www.instagram.com/p/DgG1kOWI2c3/"
   },
@@ -1847,21 +1787,6 @@
    "source": "https://www.instagram.com/p/DfhFjUMT-oR/"
   },
   {
-   "id": "ddohuni-jedong",
-   "influencer": "@ddohuni_mom",
-   "brand": "제동목장",
-   "product": "무항생제 한우 (유아식 소고기)",
-   "category": "식품",
-   "scope": "제외",
-   "price": "",
-   "start": "2026-11-10",
-   "end": "2026-11-14",
-   "period": "11/10(화) ~ 11/14(토) (5일간)",
-   "status": "종료",
-   "note": "#공구오픈 게시물 기준, 구매완료 이벤트",
-   "source": "https://www.instagram.com/p/Dfis3hYEqx9/"
-  },
-  {
    "id": "ddohuni-teeniepingbear",
    "influencer": "@ddohuni_mom",
    "brand": "티니핑",
@@ -1875,21 +1800,6 @@
    "status": "종료",
    "note": "프로필 하이라이트 제목 \"11/12 티니핑베어\" 기준 / 11/10 #공구예고 게시물에서 기간 확인",
    "source": "https://www.instagram.com/p/Dfj2OU7SkTh/"
-  },
-  {
-   "id": "oxo-zoonee",
-   "influencer": "@oxo._.dduddu",
-   "brand": "주니",
-   "product": "주니 마켓 입모아컵",
-   "category": "유아·아동",
-   "scope": "제외",
-   "price": "",
-   "start": "2026-11-10",
-   "end": "2026-11-13",
-   "period": "11/10 ~ 11/13",
-   "status": "종료",
-   "note": "게시물 캡션 공구기간 기준, 댓글 추첨 네이버페이 이벤트",
-   "source": "https://www.instagram.com/p/DfirQcymcNU/"
   },
   {
    "id": "kimzumma-modal-1114",
@@ -1962,7 +1872,7 @@
    "start": "2026-11-24",
    "end": "2026-11-29",
    "period": "11/24 10시 ~ 11/29 23:59",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "프로필 소개 \"24 Klar 세제\" (11월로 추정) / 11/17 링크 페이지 일정표로 마감일 확인 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 (캡션: 주방클리너 3개 묶음 시 개당 8천원대)",
    "source": "https://www.instagram.com/de_elisa_shop/"
   },
@@ -2110,10 +2020,10 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-24",
-   "end": "2026-11-28",
-   "period": "11/24 10시 ~ 11/28 12시",
+   "end": "",
+   "period": "11/24 ~ 연장 진행 (마감 미공지)",
    "status": "진행 중",
-   "note": "11/12 링크 페이지 일정표에 추가",
+   "note": "11/12 링크 페이지 일정표에 추가 / 11/29 링크 페이지 OPEN 목록에 유지돼 연장으로 판단",
    "source": "https://link.inpock.co.kr/karuselli_"
   },
   {
@@ -2127,7 +2037,7 @@
    "start": "2026-11-27",
    "end": "2026-12-03",
    "period": "11/27(금) 11시 ~ 12/3 자정",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "프로필 소개 일정 \"11/27 티세르 잠옷\" / 11/23 예고 게시물 (19,900원부터)",
    "source": "https://www.instagram.com/p/DgFGX8GysEv/"
   },
@@ -2200,10 +2110,10 @@
    "scope": "담당",
    "price": "19,900원~ (팔레트 모듈 수납장 기준, 정가 29,900원) / 빈투움 가로 수납장 28,900원 (정가 48,900원)",
    "start": "2026-11-19",
-   "end": "2026-11-26",
-   "period": "11/19 10시 ~ 11/26(목) (연장)",
-   "status": "종료",
-   "note": "프로필 소개 \"🔜 11/29 가로수납장 2차\" / 11/16 링크 페이지 일정 기준 11/29 → 11/19 / 판매 페이지 제목 \"[살구홈] 팔레트 모듈 수납장\"(브랜드 미표기)·\"[살구홈] 빈투움 가로 수납장\", 판매자 대연파트너스 / 11/23 링크 페이지 공구 진행중 목록에 유지돼 연장으로 판단 / 11/23·24 게시물 \"~11/26(목)까지 연장\"",
+   "end": "",
+   "period": "11/19 10시 ~ 연장 진행 (마감 미공지)",
+   "status": "진행 중",
+   "note": "프로필 소개 \"🔜 11/29 가로수납장 2차\" / 11/16 링크 페이지 일정 기준 11/29 → 11/19 / 판매 페이지 제목 \"[살구홈] 팔레트 모듈 수납장\"(브랜드 미표기)·\"[살구홈] 빈투움 가로 수납장\", 판매자 대연파트너스 / 11/23 링크 페이지 공구 진행중 목록에 유지돼 연장으로 판단 / 11/23·24 게시물 \"~11/26(목)까지 연장\" / 11/29 링크 페이지 공구 진행중 목록에 \"가로수납함(모듈미니, 모듈베이직)\"·\"가로수납함(길쭉담이,큼직담이, 실속담이)\", 바이오 Open에 다시 표시",
    "source": "https://www.instagram.com/p/Df55RZJEmmN/"
   },
   {
@@ -2547,7 +2457,7 @@
    "start": "2026-11-22",
    "end": "2026-11-27",
    "period": "11/22 21시 ~ 11/27 (연장, 오늘 마감)",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "링크 페이지 일정 기준 / 11/23 링크 페이지 OPEN 일정 (당초 11/23~11/25) / 11/27 링크 페이지 \"오늘 마감\" 표기",
    "source": "https://link.inpock.co.kr/unidongdong"
   },
@@ -2562,7 +2472,7 @@
    "start": "2026-11-25",
    "end": "2026-11-29",
    "period": "11/25 10시 ~ 11/29 23:59",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "링크 페이지 일정 기준 / 11/23 링크 페이지 \"오크밸리 뮤지엄산 PKG 최초공구\"",
    "source": "https://link.inpock.co.kr/unidongdong"
   },
@@ -2637,7 +2547,7 @@
    "start": "2026-11-24",
    "end": "2026-11-27",
    "period": "11/24(화) 10시 ~ 11/27",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "바이오 기준 (프로필 링크 없음) / 가격: 11/23 구매인증이벤트 게시물 캡션",
    "source": "https://www.instagram.com/p/DgFcjp8mlzu/"
   },
@@ -2725,10 +2635,10 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-24",
-   "end": "2026-11-27",
-   "period": "11/24 10시 ~ 11/27 23:59",
-   "status": "오늘 마감",
-   "note": "링크 페이지 일정 기준 / 가격: 숏 8,900원 / 롱 9,800원 (11/23 오픈 게시물)",
+   "end": "",
+   "period": "11/24 10시 ~ 연장 진행 (마감 미공지)",
+   "status": "진행 중",
+   "note": "링크 페이지 일정 기준 / 가격: 숏 8,900원 / 롱 9,800원 (11/23 오픈 게시물) / 11/29 링크 페이지 공구 진행중 목록·바이오 Open에 유지돼 연장으로 판단",
    "source": "https://link.inpock.co.kr/salguhome11"
   },
   {
@@ -2742,7 +2652,7 @@
    "start": "2026-11-26",
    "end": "2026-11-29",
    "period": "11/26 10시 ~ 11/29 23:59",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "링크 페이지 일정 기준 / 브랜드·가격: 링크 페이지 구매 링크 판매 페이지 \"살구홈 X 살림의 기술 미니멀 히든 수납 트롤리 2단/3단\" (정가 표기 없음)",
    "source": "https://cowin0921.cafe24.com/product/detail.html?product_no=107"
   },
@@ -2755,10 +2665,10 @@
    "scope": "담당",
    "price": "",
    "start": "2026-11-28",
-   "end": "2026-12-04",
-   "period": "11/28 10:24 ~ 12/4 23:59",
-   "status": "오픈 예정",
-   "note": "링크 페이지 일정 기준",
+   "end": "2026-12-02",
+   "period": "11/28 10:24 ~ 12/2 23:59",
+   "status": "진행 중",
+   "note": "링크 페이지 일정 기준 / 11/29 링크 페이지 일정표 마감 12/4 → 12/2 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 (캡션엔 쿠폰 할인액만)",
    "source": "https://link.inpock.co.kr/salguhome11"
   },
   {
@@ -2982,8 +2892,8 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "period": "11/23(월) 0시 ~ 11/29(일)",
-   "status": "진행 중",
-   "note": "#공구예고 게시물 / 11/23 구매자 전원 스텐 푸드자 증정, 고메번들 SSG 1만원, 네이버 멤버십데이 적립·카드 즉시할인 / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
+   "status": "오늘 마감",
+   "note": "#공구예고 게시물 / 11/23 구매자 전원 스텐 푸드자 증정, 고메번들 SSG 1만원, 네이버 멤버십데이 적립·카드 즉시할인 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 / 11/29 링크 페이지 \"~11/29\" 표기",
    "source": "https://www.instagram.com/p/DgDE83GExjm/"
   },
   {
@@ -3238,7 +3148,7 @@
    "end": "",
    "period": "11/4 오픈 ~ 마감 미공지",
    "status": "진행 중",
-   "note": "바이오 11월 예정 목록 기준, 아직 진행 중인지는 미확인",
+   "note": "바이오 11월 예정 목록 기준, 아직 진행 중인지는 미확인 / 가격: 캡션·판매 페이지에서 미확인",
    "source": "https://www.instagram.com/ttasa_roi/"
   },
   {
@@ -3432,7 +3342,7 @@
    "start": "2026-11-27",
    "end": "2026-12-04",
    "period": "11/27 10시 ~ 12/4 23:59",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "링크 페이지 일정표에 \"칠리 4차\"로만 표기돼 품목·카테고리 판단 보류 / 11/18 링크 일정표에 \"칠리 여성청결제 4차\"로 품목 확인, 여성청결제라 담당 여부 판단 보류(미분류) / 11/27 오픈 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 (링크 문구에 \"~29일\" 표기, 일정표는 12/4 마감)",
    "source": "https://link.inpock.co.kr/deelisa"
   },
@@ -3447,8 +3357,8 @@
    "start": "2026-11-29",
    "end": "2026-11-30",
    "period": "11/29 10시 ~ 11/30 23:59",
-   "status": "오픈 예정",
-   "note": "링크 페이지 일정표",
+   "status": "연기",
+   "note": "링크 페이지 일정표 / 11/29 링크 페이지 일정표·바이오에서 빠짐 (새 일정 미공지)",
    "source": "https://link.inpock.co.kr/deelisa"
   },
   {
@@ -3475,17 +3385,17 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-18",
-   "end": "",
+   "end": "2026-11-27",
    "period": "11/18 10시 오픈 (마감 미공지)",
-   "status": "진행 중",
-   "note": "예고 게시물, 구매자 전원 방수커버 증정",
+   "status": "종료",
+   "note": "예고 게시물, 구매자 전원 방수커버 증정 / 11/27 #오늘마감 게시물 / 11/29 링크 페이지 OPEN 목록에서 내려감",
    "source": "https://www.instagram.com/p/DfziibGS1WN/"
   },
   {
    "id": "appa-dweller-encore",
    "influencer": "@appasallim",
-   "brand": "(브랜드 미표기)",
-   "product": "가습기·탄소매트 앵콜",
+   "brand": "드웰러",
+   "product": "탄소매트 & 가열식 가습기 앵콜",
    "category": "생활가전",
    "scope": "담당",
    "price": "",
@@ -3493,7 +3403,7 @@
    "end": "2026-12-06",
    "period": "12/1 11시 ~ 12/7 0시",
    "status": "오픈 예정",
-   "note": "링크 페이지 일정표 / 지난 가습기·탄소매트 공구는 드웰러였음(앵콜이라 같은 브랜드로 보이나 미표기)",
+   "note": "링크 페이지 일정표 / 지난 가습기·탄소매트 공구는 드웰러였음(앵콜이라 같은 브랜드로 보이나 미표기) / 11/27 12월 라인업 게시물 \"드웰러 탄소매트 & 가열식 가습기(12/1)\"로 브랜드 확인",
    "source": "https://litt.ly/appasallim"
   },
   {
@@ -3627,8 +3537,8 @@
    "start": "2026-11-21",
    "end": "2026-11-27",
    "period": "11/21(토) 10시 ~ 11/27(금) (7일간)",
-   "status": "오늘 마감",
-   "note": "예고 게시물 / 한의원용 온열 돌뜸(의료기기)이라 카테고리 판단 보류 / 모든 공구 오전 10시 오픈 / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
+   "status": "종료",
+   "note": "예고 게시물 / 한의원용 온열 돌뜸(의료기기)이라 카테고리 판단 보류 / 모든 공구 오전 10시 오픈 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 / 11/29 링크 페이지·바이오에서 내려감",
    "source": "https://www.instagram.com/p/Df-_EQIE2sT/"
   },
   {
@@ -3822,7 +3732,7 @@
    "start": "2026-11-27",
    "end": "2026-12-02",
    "period": "11/27(금) 10시 ~ 12/2(수) (6일간)",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "11/17 \"11월4주차-12월1주차 공동구매 예고\" 게시물 / 품목이 적혀 있지 않아 카테고리 판단 보류 / 11/27 오픈 게시물 공구기간 / 가격: CJ온스타일 판매 페이지(M1244364) 기준, 카드 할인 전",
    "source": "https://www.instagram.com/p/DgOclFxkxzi/"
   },
@@ -3838,7 +3748,7 @@
    "end": "",
    "period": "11/30(월) 10시 오픈 (마감 미공지)",
    "status": "오픈 예정",
-   "note": "11/17 공동구매 예고 게시물, 가격 인상 전 금액으로 진행 예정 / 11/23 바이오 [공구예고]에서 빠짐 (11/30엔 드롱기 에보라떼로 표기) — 일정 변경 가능성",
+   "note": "11/17 공동구매 예고 게시물, 가격 인상 전 금액으로 진행 예정 / 11/23 바이오 [공구예고]에서 빠짐 (11/30엔 드롱기 에보라떼로 표기) — 일정 변경 가능성 / 11/29 바이오·링크 페이지 일정에 없음",
    "source": "https://www.instagram.com/p/Df2G_kiToCx/"
   },
   {
@@ -3868,7 +3778,7 @@
    "end": "",
    "period": "12/4(금) 10시 오픈 (마감 미공지)",
    "status": "오픈 예정",
-   "note": "11/17 공동구매 예고 게시물",
+   "note": "11/17 공동구매 예고 게시물 / 11/29 바이오·링크 페이지 일정에 없음",
    "source": "https://www.instagram.com/p/Df2G_kiToCx/"
   },
   {
@@ -3919,8 +3829,8 @@
   {
    "id": "appa-pajama",
    "influencer": "@appasallim",
-   "brand": "(브랜드 미표기)",
-   "product": "신규 잠옷 런칭",
+   "brand": "티세르",
+   "product": "잠옷 (키즈 사이즈 포함)",
    "category": "의류·신발·잡화",
    "scope": "제외",
    "price": "",
@@ -3928,7 +3838,7 @@
    "end": "2026-12-06",
    "period": "12/3 11시 ~ 12/7 0시",
    "status": "오픈 예정",
-   "note": "",
+   "note": "11/27 12월 라인업 게시물 \"티세르 잠옷(12/3)\"으로 브랜드 확인",
    "source": "https://litt.ly/appasallim"
   },
   {
@@ -4047,7 +3957,7 @@
    "start": "2026-11-19",
    "end": "2026-11-29",
    "period": "11/19(목) 10시 ~ 11/29",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "",
    "source": "https://www.instagram.com/p/Df4M_KLE4sC/"
   },
@@ -4107,7 +4017,7 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "period": "11/23(월) 10시 ~ 11/29(일) 23:59 (연장)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "선착순 100명 네이버페이 5천원, 매트당 대형 빨래망 증정 / 가격: 스룩페이 판매 페이지 기준 / 11/27 링크 페이지 OPEN 11.23~11.29 \"주말까지\"로 연장 확인",
    "source": "https://www.instagram.com/p/DgED9GQE-ku/"
   },
@@ -4135,10 +4045,10 @@
    "scope": "담당",
    "price": "",
    "start": "2026-11-24",
-   "end": "",
-   "period": "11/24(화) 11시 오픈 (마감 미공지)",
+   "end": "2026-12-01",
+   "period": "11/24(화) 11시 ~ 12/1 자정 마감",
    "status": "진행 중",
-   "note": "11/22 소개 게시물, 구매자 전원 네이버페이백 3만원·구매인증 3명 닌자 멀티쿠커 / 링크 페이지 OPEN 목록엔 아직 없어 오픈 예정으로 둠 (날짜 미공지) / 11/23 오픈 예고 게시물 \"11월 24일 화요일 11시\", 링크 페이지 OPEN 목록 등록 / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
+   "note": "11/22 소개 게시물, 구매자 전원 네이버페이백 3만원·구매인증 3명 닌자 멀티쿠커 / 링크 페이지 OPEN 목록엔 아직 없어 오픈 예정으로 둠 (날짜 미공지) / 11/23 오픈 예고 게시물 \"11월 24일 화요일 11시\", 링크 페이지 OPEN 목록 등록 / 가격: 상품 링크가 네이버 쇼핑이라 미확인 / 11/27 게시물 \"12월 1일 자정 칼마감\" (12/1 0시인지 24시인지 불명확)",
    "source": "https://www.instagram.com/p/DgFbSX0H5ZR/"
   },
   {
@@ -4212,7 +4122,7 @@
    "start": "2026-11-24",
    "end": "2026-11-29",
    "period": "11/24(화) ~ 11/29(일) (6일간)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "투숙기간 11/25~2027/2/28",
    "source": "https://www.instagram.com/p/DgC0bSzyZ0w/"
   },
@@ -4227,7 +4137,7 @@
    "start": "2026-11-23",
    "end": "2026-11-28",
    "period": "11/23(월) 11시 ~ 11/28(토) (연장)",
-   "status": "진행 중",
+   "status": "종료",
    "note": "11/26 게시물·링크 페이지 \"토요일까지연장\"",
    "source": "https://www.instagram.com/p/Df9mvLXy_NT/"
   },
@@ -4272,7 +4182,7 @@
    "start": "2026-11-24",
    "end": "2026-11-27",
    "period": "11/24 ~ 11/27",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "11/23 게시물 \"공구기간 : 11월 24일부터 11월 27일까지\"",
    "source": "https://www.instagram.com/p/DgH58FKE-am/"
   },
@@ -4287,7 +4197,7 @@
    "start": "2026-11-24",
    "end": "2026-11-27",
    "period": "11/24 ~ 11/27",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "11/26 게시물 \"공구기간 : 11월 24일부터 11월 27일까지\"",
    "source": "https://www.instagram.com/p/DgALl1kPmNU/"
   },
@@ -4317,7 +4227,7 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "period": "11/23 ~ 11/29 (총 7일간)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "가격: 라라홈 판매 페이지(Seq=55332) 기준",
    "source": "https://www.instagram.com/p/DgCwWTlFKu0/"
   },
@@ -4437,7 +4347,7 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "period": "11/25(수) 10시 ~ 11/27(금)",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "11/23 게시물 공구 일정",
    "source": "https://www.instagram.com/p/DgFXlajmhzB/"
   },
@@ -4497,7 +4407,7 @@
    "start": "2026-11-24",
    "end": "2026-11-27",
    "period": "11/24(화) 21시 ~ 11/27",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "",
    "source": "https://www.instagram.com/p/DgC2zerNnHP/"
   },
@@ -4527,7 +4437,7 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "period": "11/23 19시 라이브 오픈 ~ 11/29",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "11/23 게시물 \"잠시후10시오픈\", 링크 페이지 공구중 / 링크 페이지 \"(~11/29)\"",
    "source": "https://www.instagram.com/p/DgEIhtpkmfy/"
   },
@@ -4542,7 +4452,7 @@
    "start": "2026-11-23",
    "end": "2026-11-27",
    "period": "11/23 오픈 ~ 11/27 (오늘 마감)",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "11/22 핫딜예고 게시물 / 11/23 #핫딜오픈 게시물·링크 페이지 \"[최초공구] 상하복 맛집 하트베이비\" / 11/27 링크 페이지 \"[오늘마감] 상하복 맛집 하트베이비\"",
    "source": "https://www.instagram.com/p/DgGoUZhEt0w/"
   },
@@ -4782,8 +4692,8 @@
    "start": "2026-11-28",
    "end": "",
    "period": "11/28 오픈 예정 (마감 미공지)",
-   "status": "오픈 예정",
-   "note": "프로필 소개 \"11/28 멀티가방\" + 링크 페이지 \"디어커스 x 수수진작가 팝콘 플리츠백\" (같은 공구로 추정)",
+   "status": "진행 중",
+   "note": "프로필 소개 \"11/28 멀티가방\" + 링크 페이지 \"디어커스 x 수수진작가 팝콘 플리츠백\" (같은 공구로 추정) / 11/29 링크 페이지 \"카루셀리 단독! 플리츠백 장바구니\" 표시, 바이오 멀티 가방 OPEN",
    "source": "https://www.instagram.com/karuselli_/"
   },
   {
@@ -4872,7 +4782,7 @@
    "start": "2026-11-24",
    "end": "2026-11-29",
    "period": "11/24 ~ 11/29 (총 6일간)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "게시물 캡션 기간 / 가격: 라라홈 판매 페이지(Seq=55338) 기준",
    "source": "https://www.instagram.com/p/DgJTSldEbbV/"
   },
@@ -4902,7 +4812,7 @@
    "start": "2026-11-26",
    "end": "2026-11-29",
    "period": "11/26(목) 오전 10시 ~ 11/29(일) 밤 12시",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "11/25 공구 오픈 게시물 캡션 (기간·구성별 공구가), 공구 기간 셀룰로오스 수세미 2P 증정",
    "source": "https://www.instagram.com/p/DgL3Ct4iJOQ/"
   },
@@ -4917,7 +4827,7 @@
    "start": "2026-11-25",
    "end": "2026-11-29",
    "period": "11/25(수) 10시 ~ 11/29(일)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "11/24 #오픈 게시물 캡션 / 11/26 오전 11시 오늘의집 라이브 / 가격: 링크 페이지 오늘의집 판매 페이지(goods 4289096) 기준",
    "source": "https://www.instagram.com/p/DgJNc4sE5h0/"
   },
@@ -4932,7 +4842,7 @@
    "start": "2026-11-27",
    "end": "",
    "period": "11/27(금) 오전 10시 오픈 (마감 미공지)",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "11/25 게시물 캡션 / 11/26 게시물 \"11/27 오전 10시 오픈\"으로 시작일 정정",
    "source": "https://www.instagram.com/p/DgOa_aXEosD/"
   },
@@ -4962,7 +4872,7 @@
    "start": "2026-11-25",
    "end": "2026-11-29",
    "period": "11/25(수) ~ 11/29(일) (5일간)",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "공구오픈 게시물 캡션 (5팩 31,500원 / 10팩 60,000원) + 링크 페이지",
    "source": "https://www.instagram.com/p/DgJTTi3krlR/"
   },
@@ -4977,7 +4887,7 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "period": "11/25(수) ~ 11/27(금) (3일간)",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "공구오픈 게시물 캡션 + 링크 페이지 (품목은 링크 페이지 기준 추정)",
    "source": "https://www.instagram.com/p/DgKe6UwS8Ap/"
   },
@@ -4992,7 +4902,7 @@
    "start": "2026-11-25",
    "end": "2026-11-29",
    "period": "11/25 ~ 11/29",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "게시물 캡션 공구기간",
    "source": "https://www.instagram.com/p/DgJTRCPE1Zm/"
   },
@@ -5007,7 +4917,7 @@
    "start": "2026-11-26",
    "end": "2026-11-29",
    "period": "11/26 ~ 11/29",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "게시물 캡션",
    "source": "https://www.instagram.com/p/DgL4CcsExEz/"
   },
@@ -5022,7 +4932,7 @@
    "start": "2026-11-27",
    "end": "",
    "period": "11/27(금) 21시 오픈 (마감 미공지)",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "게시물 캡션",
    "source": "https://www.instagram.com/p/DgKev2iPnrJ/"
   },
@@ -5037,7 +4947,7 @@
    "start": "2026-11-27",
    "end": "",
    "period": "11/27(금) 10시 오픈 (마감 미공지)",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "게시물 캡션 / 11/27 오픈 게시물·링크 페이지 \"카페봉봉 레인보우 피아노\" / 11/27 무료배송 안내와 달리 배송비 4,000원 표시 이슈 공지",
    "source": "https://www.instagram.com/p/DgJkYQLPuK0/"
   },
@@ -5172,7 +5082,7 @@
    "start": "2026-11-27",
    "end": "2026-11-29",
    "period": "11/27(금) 10시 ~ 11/29 (금토일 3일간)",
-   "status": "오늘 오픈",
+   "status": "오늘 마감",
    "note": "11/25 #오픈예고 게시물 / 11/27 링크 페이지 \"프롬베베 공주신발 겨울신상\" 금토일 3일",
    "source": "https://www.instagram.com/p/DgKboHUyUfM/"
   },
@@ -5187,7 +5097,7 @@
    "start": "2026-11-26",
    "end": "2026-11-29",
    "period": "11/26 10시 ~ 11/29",
-   "status": "진행 중",
+   "status": "오늘 마감",
    "note": "게시물 캡션 공구기간",
    "source": "https://www.instagram.com/p/DgL36aTk9HD/"
   },
@@ -5202,7 +5112,7 @@
    "start": "2026-11-25",
    "end": "2026-11-27",
    "period": "11/25 10시 ~ 11/27",
-   "status": "오늘 마감",
+   "status": "종료",
    "note": "게시물 캡션 공구기간",
    "source": "https://www.instagram.com/p/DgJNQa2DzZc/"
   },
@@ -5247,8 +5157,8 @@
    "start": "2026-11-27",
    "end": "",
    "period": "11/27 ~ 재고 소진 시 마감",
-   "status": "오늘 오픈",
-   "note": "예고 게시물 캡션 기간 / 브랜드: 캡션·판매 페이지(Seq=55368)에 표기 없음 / 가격: 라라홈 판매 페이지 기준",
+   "status": "진행 중",
+   "note": "예고 게시물 캡션 기간 / 브랜드: 캡션·판매 페이지(Seq=55368)에 표기 없음 / 가격: 라라홈 판매 페이지 기준 / 11/29 판매 페이지(Seq=55368)에도 브랜드 표기 없음",
    "source": "https://www.instagram.com/p/DgNDhDnlHR3/"
   },
   {
@@ -5262,8 +5172,8 @@
    "start": "2026-11-27",
    "end": "2026-12-01",
    "period": "11/27 ~ 12/1 (총 5일간)",
-   "status": "오늘 오픈",
-   "note": "예고 게시물 캡션 기간 / 가격: 캡션·판매 페이지에서 미확인 (11/27 오전 링크 페이지에 아직 상품 없음)",
+   "status": "진행 중",
+   "note": "예고 게시물 캡션 기간 / 가격: 캡션·판매 페이지에서 미확인 (11/27 오전 링크 페이지에 아직 상품 없음) / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
    "source": "https://www.instagram.com/p/DgMWQCrIDzI/"
   },
   {
@@ -5290,10 +5200,10 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-27",
-   "end": "",
-   "period": "11/27 10시 재오픈 (마감 미공지, 한정수량)",
-   "status": "오늘 오픈",
-   "note": "11/26 예고·11/27 오픈 게시물",
+   "end": "2026-11-29",
+   "period": "11/27 ~ 11/29(일)",
+   "status": "오늘 마감",
+   "note": "11/26 예고·11/27 오픈 게시물 / 11/29 링크 페이지 \"오늘(일) 마감\"",
    "source": "https://www.instagram.com/p/DgOaXmikoIA/"
   },
   {
@@ -5304,12 +5214,12 @@
    "category": "유아·아동",
    "scope": "제외",
    "price": "",
-   "start": "",
-   "end": "",
-   "period": "기간 미표기",
-   "status": "진행 중",
-   "note": "11/26 게시물·링크 페이지 공구중 목록",
-   "source": "https://www.instagram.com/p/DgNDmuoE1OJ/"
+   "start": "2026-11-26",
+   "end": "2026-11-29",
+   "period": "11/26 ~ 11/29",
+   "status": "오늘 마감",
+   "note": "11/26 게시물·링크 페이지 공구중 목록 / 11/27·11/28 게시물 공구기간 \"11월 26일부터 11월 29일까지\"",
+   "source": "https://www.instagram.com/p/DgRIfNFExta/"
   },
   {
    "id": "dudung-xylodream",
@@ -5322,7 +5232,7 @@
    "start": "2026-11-27",
    "end": "",
    "period": "11/27 오픈 (마감 미공지)",
-   "status": "오늘 오픈",
+   "status": "진행 중",
    "note": "11/27 게시물 기준, 시작일은 게시 시각으로 추정",
    "source": "https://www.instagram.com/p/DgOdRYXI2WV/"
   },
@@ -5335,11 +5245,11 @@
    "scope": "제외",
    "price": "",
    "start": "2026-11-27",
-   "end": "",
-   "period": "11/27(금) 21시 오픈 (마감 미공지)",
-   "status": "오늘 오픈",
-   "note": "11/26 예고 게시물",
-   "source": "https://www.instagram.com/p/DgNH3XZTmLM/"
+   "end": "2026-11-29",
+   "period": "11/27(금) 21시 ~ 11/29(일)",
+   "status": "오늘 마감",
+   "note": "11/26 예고 게시물 / 11/27 게시물 공구기간 \"11/27(금) ~ 11/29(일)\"",
+   "source": "https://www.instagram.com/p/DgPmlXoI_3Y/"
   },
   {
    "id": "5bok-munchio",
@@ -5400,6 +5310,291 @@
    "status": "오픈 예정",
    "note": "링크 페이지 일정표",
    "source": "https://link.inpock.co.kr/unidongdong"
+  },
+  {
+   "id": "appa-vsl3",
+   "influencer": "@appasallim",
+   "brand": "VSL#3",
+   "product": "유산균",
+   "category": "건강식품",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-08",
+   "end": "",
+   "period": "12/8 오픈 예정 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 12월 라인업 게시물",
+   "source": "https://www.instagram.com/p/DgTmaF8EpA3/"
+  },
+  {
+   "id": "appa-originique",
+   "influencer": "@appasallim",
+   "brand": "오리지니크",
+   "product": "치약 & 바스캐디",
+   "category": "생활용품",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-12-10",
+   "end": "",
+   "period": "12/10 오픈 예정 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 12월 라인업 게시물",
+   "source": "https://www.instagram.com/p/DgTmaF8EpA3/"
+  },
+  {
+   "id": "appa-jimsanderson",
+   "influencer": "@appasallim",
+   "brand": "짐샌더슨",
+   "product": "롤앤고 쇼퍼백",
+   "category": "의류·신발·잡화",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-15",
+   "end": "",
+   "period": "12/15 오픈 예정 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 12월 라인업 게시물",
+   "source": "https://www.instagram.com/p/DgTmaF8EpA3/"
+  },
+  {
+   "id": "appa-cubeon",
+   "influencer": "@appasallim",
+   "brand": "큐브온",
+   "product": "멀티 충전기 (1~65cm 자동 감김 케이블)",
+   "category": "미분류",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-12-22",
+   "end": "",
+   "period": "12/22 오픈 예정 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 12월 라인업 게시물 / 충전기라 카테고리 판단 보류",
+   "source": "https://www.instagram.com/p/DgTmaF8EpA3/"
+  },
+  {
+   "id": "sjingg-therabody",
+   "influencer": "@sjingg_",
+   "brand": "테라바디",
+   "product": "마사지건 (미니 3세대·센스 2세대) & 웨이브 솔로·듀오 진동 마사지볼 (AWW)",
+   "category": "미분류",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-11-27",
+   "end": "2026-12-03",
+   "period": "11/27 ~ 12/3",
+   "status": "진행 중",
+   "note": "11/27 게시물 \"지금부터 3일까지 AWW\" / 마사지기기라 카테고리 판단 보류 / 가격: 캡션·판매 페이지에서 미확인 (캡션엔 솔로 진동볼 \"7만원의 행복\" 언급만)",
+   "source": "https://www.instagram.com/p/DgP28GyE7ch/"
+  },
+  {
+   "id": "oxo-babysharkpotty",
+   "influencer": "@oxo._.dduddu",
+   "brand": "(브랜드 미표기)",
+   "product": "아기상어 유아변기 (2차)",
+   "category": "유아·아동",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-01",
+   "end": "",
+   "period": "12/1(화) 10시 오픈 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 예고 게시물, 공구가 4만원대",
+   "source": "https://www.instagram.com/p/DgSNJzWPkAv/"
+  },
+  {
+   "id": "kimzumma-rangeguard",
+   "influencer": "@kim.zumma",
+   "brand": "(브랜드 미공지)",
+   "product": "렌지가드",
+   "category": "주방 생활용품",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-12-08",
+   "end": "2026-12-13",
+   "period": "12/8 12:33 ~ 12/13 12:33",
+   "status": "오픈 예정",
+   "note": "링크 페이지 오픈 스케줄",
+   "source": "https://link.inpock.co.kr/kim.zumma"
+  },
+  {
+   "id": "kimzumma-ninja",
+   "influencer": "@kim.zumma",
+   "brand": "닌자",
+   "product": "에어프라이어",
+   "category": "주방가전",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-12-15",
+   "end": "2026-12-20",
+   "period": "12/15 12:33 ~ 12/20 12:33",
+   "status": "오픈 예정",
+   "note": "링크 페이지 오픈 스케줄 \"닌자 에프\"",
+   "source": "https://link.inpock.co.kr/kim.zumma"
+  },
+  {
+   "id": "kimzumma-critida",
+   "influencer": "@kim.zumma",
+   "brand": "크리티다",
+   "product": "올리브오일 (햇오일)",
+   "category": "식품",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "period": "12/21 12:34 ~ 12/24 12:34",
+   "status": "오픈 예정",
+   "note": "링크 페이지 오픈 스케줄",
+   "source": "https://link.inpock.co.kr/kim.zumma"
+  },
+  {
+   "id": "kimzumma-fiskars",
+   "influencer": "@kim.zumma",
+   "brand": "피스카스",
+   "product": "가위",
+   "category": "주방조리도구·테이블웨어",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "period": "12/28 15:50 ~ 1/4 15:50",
+   "status": "오픈 예정",
+   "note": "링크 페이지 오픈 스케줄 / 지난 밧드야 스텐 가위와 같은 분류",
+   "source": "https://link.inpock.co.kr/kim.zumma"
+  },
+  {
+   "id": "rara-clenheim",
+   "influencer": "@rara__home_",
+   "brand": "클렌하임",
+   "product": "그립샷 스팀청소기",
+   "category": "생활가전",
+   "scope": "담당",
+   "price": "109,000원 (소비자가 258,000원)",
+   "start": "2026-11-29",
+   "end": "2026-12-03",
+   "period": "11/29 ~ 12/3 (5일간)",
+   "status": "오늘 오픈",
+   "note": "공구예고 게시물 캡션 기간 / 가격: 라라홈 판매 페이지(Seq=55398) 기준",
+   "source": "https://www.instagram.com/p/DgSNHpjFE0S/"
+  },
+  {
+   "id": "rara-minix",
+   "influencer": "@rara__home_",
+   "brand": "미닉스",
+   "product": "미니 김치냉장고 더시프트 39L (소형 뚜껑형)",
+   "category": "주방가전",
+   "scope": "담당",
+   "price": "",
+   "start": "2026-11-28",
+   "end": "2026-11-30",
+   "period": "11/28 ~ 11/30 (3일간)",
+   "status": "진행 중",
+   "note": "공구오픈 게시물 캡션 기간 / 가격: 상품 링크가 네이버 쇼핑이라 미확인",
+   "source": "https://www.instagram.com/p/DgRqym1FC7i/"
+  },
+  {
+   "id": "rara-gheebutter",
+   "influencer": "@rara__home_",
+   "brand": "거두올림",
+   "product": "기버터 (국내생산, 뉴질랜드 목초우)",
+   "category": "식품",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-11-29",
+   "end": "2026-12-03",
+   "period": "11/29 ~ 12/3 (5일간)",
+   "status": "오늘 오픈",
+   "note": "공구예고 게시물, 1만원대 특가",
+   "source": "https://www.instagram.com/p/DgRWLu5FCSE/"
+  },
+  {
+   "id": "rara-holoholo",
+   "influencer": "@rara__home_",
+   "brand": "홀로홀로",
+   "product": "미니텀블러",
+   "category": "주방조리도구·테이블웨어",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-11-28",
+   "end": "",
+   "period": "11/28 ~ 재고 소진 시 마감",
+   "status": "진행 중",
+   "note": "공구오픈 게시물 캡션",
+   "source": "https://www.instagram.com/p/DgRPTSQFLZZ/"
+  },
+  {
+   "id": "ejcook-treecher",
+   "influencer": "@ej_cook_",
+   "brand": "트리쳐",
+   "product": "원목 도마 (미니 슬롯박스 신제품)",
+   "category": "주방조리도구·테이블웨어",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-02",
+   "end": "",
+   "period": "12/2(수) 10시 오픈 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/28 예고 게시물",
+   "source": "https://www.instagram.com/p/DgSII2QhgQ3/"
+  },
+  {
+   "id": "ttasa-sofitel",
+   "influencer": "@ttasa_roi",
+   "brand": "소피텔 앰배서더 서울",
+   "product": "호텔 숙박 (마이리얼트립 새해맞이 프로모션)",
+   "category": "숙박",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-12-03",
+   "end": "2026-12-09",
+   "period": "12/3(목) 11시 ~ 12/9(수)",
+   "status": "오픈 예정",
+   "note": "11/27·11/28 예고 게시물, 투숙 12/3~2027/2/28",
+   "source": "https://www.instagram.com/p/DgRGJgKScbL/"
+  },
+  {
+   "id": "ttasa-incheonhotel",
+   "influencer": "@ttasa_roi",
+   "brand": "(호텔명 미공지)",
+   "product": "인천 5성급 호텔 숙박",
+   "category": "숙박",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "period": "11/30(월) 17시 ~ 12/4(금)",
+   "status": "오픈 예정",
+   "note": "11/27 예고 게시물, 라이브 11/30 19시, 투숙 12/2~2027/2/28",
+   "source": "https://www.instagram.com/p/DgPaM3EoIVV/"
+  },
+  {
+   "id": "dudung-cienta",
+   "influencer": "@dudung_love",
+   "brand": "씨엔타",
+   "product": "아동복 올해 마지막 특가 (11가지 라인업)",
+   "category": "유아·아동",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-11-30",
+   "end": "",
+   "period": "11/30(월) 21시 오픈 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/28 예고 게시물",
+   "source": "https://www.instagram.com/p/DgSVlwzMFFH/"
+  },
+  {
+   "id": "dudung-minidodo",
+   "influencer": "@dudung_love",
+   "brand": "미니두두",
+   "product": "NEW 스트라이프 스카프 (CJ, 최초 공개)",
+   "category": "유아·아동",
+   "scope": "제외",
+   "price": "",
+   "start": "2026-11-30",
+   "end": "",
+   "period": "11/30(월) 10시 오픈 (마감 미공지)",
+   "status": "오픈 예정",
+   "note": "11/27 예고 게시물",
+   "source": "https://www.instagram.com/p/DgPwgxCBrr9/"
   }
  ]
 }
